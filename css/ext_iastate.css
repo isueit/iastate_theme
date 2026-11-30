@@ -964,33 +964,33 @@ div.fontawesome-icon i {
 
 /* Card Colors */
 .bean-card_label.Green {
-	background: var(--btn-success-color);
+	background: var(--btn-success-color, #008540);
 }
 .bean-card_label.Partial.Green {
-	background-color: var(--btn-success-color);
+	background-color: var(--btn-success-color, #008540);
 }
 .bean-card_label.Dk.Red {
-	background: var(--secondary-color);
+	background: var(--secondary-color, #7c2529);
 }
 .bean-card_label.Partial.Dk.Red {
-	background-color: var(--secondary-color);
+	background-color: var(--secondary-color, #7c2529);
 }
 .bean-card_label.Dark.Blue {
-	background: var(--tertiary-color);
+	background: var(--tertiary-color, #003d4c);
 }
 .bean-card_label.Partial.Dk.Blue {
-	background-color: var(--tertiary-color);
+	background-color: var(--tertiary-color, #003d4c);
 }
 
 /* Changes color of border depending on selected label color) */
 .bean-card_body.Green {
-	border-color: var(--btn-success-color);
+	border-color: var(--btn-success-color, #008540);
 }
 .bean-card_body.Dark.Red {
-	border-color: var(--secondary-color);
+	border-color: var(--secondary-color, #7c2529);
 }
 .bean-card_body.Dark.Blue {
-	border-color: var(--tertiary-color);
+	border-color: var(--tertiary-color, #003d4c);
 }
 
 /*
