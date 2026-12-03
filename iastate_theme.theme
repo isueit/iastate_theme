@@ -192,7 +192,7 @@ function iastate_theme_preprocess_page(&$variables)
   if ($isu_navbar == 'local' && file_exists(DRUPAL_ROOT . '/local/isu-navbar.htm')) {
     $variables['isu_navbar_html'] = Markup::create(file_get_contents(DRUPAL_ROOT . '/local/isu-navbar.htm'));
   }
- 
+
   // Donation Link
   $support_extension = theme_get_setting('support_extension');
   // Fallback if setting is not stored yet
@@ -482,6 +482,8 @@ function iastate_theme_theme_suggestions_node_alter(array &$suggestions, array $
 {
   $site = preg_replace('/[^a-z0-9_]/', '_', _iastate_theme_site_folder());
   foreach ($suggestions as $suggestion) {
-    $suggestions[] = $suggestion . '__' . $site;
+    if (!is_array($suggestion)) {
+      $suggestions[] = $suggestion . '__' . $site;
+    }
   }
 }
