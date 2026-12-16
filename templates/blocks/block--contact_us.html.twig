@@ -46,7 +46,7 @@
       {% if content.field_contact_creator_address[0] %}
         <div class="isu-footer_contact-col">
           <h3 class="isu-footer_contact-label">
-            <i class="fa-solid fa-location-dot"></i>Visit us
+            <i class="fa-solid fa-location-dot"></i>{{ 'Visit us'|t }}
           </h3>
           <p>{{ content.field_contact_creator_address[0] }}</p>
         </div>
@@ -55,7 +55,7 @@
       {% if content.field_contact_creator_phone[0] %}
         <div class="isu-footer_contact-col">
           <h3 class="isu-footer_contact-label">
-            <i class="fa-solid fa-phone"></i>Call us
+            <i class="fa-solid fa-phone"></i>{{ 'Call us'|t }}
           </h3>
           {% set phone = content.field_contact_creator_phone[0]|render|striptags|trim %}
           <p><a href="tel:{{ phone|replace({' ': '', '(': '', ')': '', '-': '', '.': ''}) }}">{{ phone }}</a></p>
@@ -69,7 +69,7 @@
       {% if content.field_contact_creator_email[0] %}
         <div class="isu-footer_contact-col">
           <h3 class="isu-footer_contact-label">
-            <i class="fa-solid fa-envelope-open-text"></i>Email us
+            <i class="fa-solid fa-envelope-open-text"></i>{{ 'Email us'|t }}
           </h3>
           {{ content.field_contact_creator_email[0] }}
         </div>
