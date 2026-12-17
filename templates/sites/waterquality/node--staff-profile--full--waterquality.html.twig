@@ -37,7 +37,7 @@
   <div class="staff-profile">
 
     {# ── Row 1: Photo | Name+Bio | Contact ────────────────────────────── #}
-    <div class="staff-profile__top{{ not content.field_wq_bio|render|striptags|trim ? ' staff-profile__top--no-bio' }}">
+    <div class="staff-profile__top{{ not content.body|render|striptags|trim ? ' staff-profile__top--no-bio' }}">
 
       {# Photo #}
       <div class="staff-profile__photo">
@@ -52,9 +52,9 @@
             {{- sp_display_title -}}
           </p>
         {% endif %}
-        {% if content.field_wq_bio|render %}
+        {% if content.body|render %}
           <div class="staff-profile__bio-body" itemprop="description">
-            {{ content.field_wq_bio }}
+            {{ content.body }}
           </div>
         {% endif %}
       </div>
